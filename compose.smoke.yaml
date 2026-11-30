@@ -1,7 +1,7 @@
 # A standalone disposable test stack. Never combines with docker-compose.yaml or .env.
 services:
   database:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_USER: smoke
       POSTGRES_PASSWORD: smoke-test-only
